@@ -1,0 +1,80 @@
+.thread-ai {
+  width: min(540px, calc(100% - 28px));
+  max-height: min(90dvh, 840px);
+  padding: 23px;
+  border: 1px solid var(--border-strong,var(--line,#d2d2d7));
+  border-radius: 18px;
+  color: var(--ink,#1d1d1f);
+  background: var(--surface-opaque,var(--surface,#fff));
+  box-shadow: var(--shadow,0 18px 48px #0003);
+  overflow: auto;
+  font-family: -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+.thread-ai::backdrop { background: #10152577; }
+.thread-ai[open] { display: grid; gap: 13px; }
+.thread-ai [hidden] { display: none !important; }
+.thread-ai .ai-heading, .thread-ai .ai-footer, .thread-ai .ai-presets { display: flex; align-items: flex-start; gap: 8px; }
+.thread-ai .ai-heading { justify-content: space-between; }
+.thread-ai .ai-heading h2 { font-size: 23px; letter-spacing: -.03em; margin: 0 0 3px; }
+.thread-ai .ai-heading p { margin: 0; }
+.thread-ai .ai-muted,.thread-ai .ai-privacy,.thread-ai .ai-status { font-size: 12px; color: var(--muted,#67676a); line-height: 1.4; }
+.thread-ai .ai-status { color: var(--ink,#1d1d1f); }
+.thread-ai .ai-privacy,.thread-ai .ai-status { margin: 0; }
+.thread-ai .ai-status:empty { display: none; }
+
+.thread-ai .ai-field { display: grid; gap: 5px; color: var(--muted,#67676a); font-weight: 600; font-size: 12px; min-width: 0; }
+.thread-ai .ai-settings { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0,1fr); gap: 9px; }
+.thread-ai .ai-settings .ai-field:last-child { grid-column: 1 / -1; }
+.thread-ai input,.thread-ai select,.thread-ai textarea {
+  box-sizing:border-box;
+  width:100%;
+  min-width:0;
+  font: inherit;
+  font-weight:400;
+  font-size:13px;
+  line-height:1.45;
+  color: var(--ink,#1d1d1f);
+  border: 1px solid var(--line,#d2d2d7);
+  background: var(--panel,#f5f5f7);
+  border-radius: 8px;
+  padding: 7px 9px;
+}
+.thread-ai textarea { resize: vertical; }
+.thread-ai button {
+  font: inherit;
+  font-size:12px;
+  font-weight:600;
+  color: var(--ink,#1d1d1f);
+  background: var(--panel,#f5f5f7);
+  border: 1px solid var(--line,#d2d2d7);
+  border-radius: 7px;
+  min-height: 30px;
+  padding: 5px 9px;
+  cursor:pointer;
+}
+.thread-ai button:disabled { opacity:.58; cursor:default; }
+.thread-ai .ai-subtle { background: transparent; border-color: transparent; color: var(--muted,#67676a); }
+.thread-ai button:hover:not(:disabled) { border-color: var(--border-strong,var(--line,#d2d2d7)); }
+.thread-ai .ai-send { background: var(--accent,#0066cc); color: #fff; border-color:transparent; }
+html[data-theme="dark"] .thread-ai .ai-send { color: #14161b; }
+.thread-ai :focus-visible { outline: 2px solid var(--accent,#0066cc); outline-offset:2px; }
+
+.thread-ai .ai-context { border:1px solid var(--line,#d2d2d7); border-radius: 8px; padding:8px 10px; }
+.thread-ai .ai-context summary { font-size:12px; overflow-wrap:anywhere; cursor:pointer; }
+.thread-ai .ai-context pre {
+  white-space:pre-wrap;
+  overflow-wrap:anywhere;
+  max-height:120px;
+  overflow:auto;
+  margin:8px 0 0;
+  color:var(--muted,#67676a);
+  font: inherit;
+  font-size:12px;
+}
+.thread-ai .ai-presets { flex-wrap: wrap; }
+.thread-ai .ai-footer { justify-content:flex-end; align-items:center; flex-wrap: wrap; }
+
+@media (max-width: 420px) {
+  .thread-ai { padding:14px; }
+  .thread-ai .ai-settings { grid-template-columns: 1fr; }
+}

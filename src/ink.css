@@ -1,0 +1,20 @@
+.ink-picker { display:flex; align-items:center; }
+.ink-trigger { display:flex; align-items:center; gap:6px; min-height:26px; cursor:pointer; padding:3px 7px 3px 4px; border-radius:7px; border:1px solid var(--line); background:var(--surface-opaque); color:var(--ink); font:600 11px system-ui; }
+.ink-trigger:hover,.ink-trigger[aria-expanded="true"] { background:var(--hover); border-color:var(--border-strong); }
+.ink-sample { width:15px; height:15px; border-radius:4px; background:var(--accent); border:1px solid var(--border-strong); }
+.ink-panel { inset:auto; position:fixed; box-sizing:border-box; margin:0; width:238px; padding:11px; border-radius:14px; border:1px solid var(--line); color:var(--ink); background:var(--surface-opaque); box-shadow:var(--shadow); font:500 12px system-ui; }
+.ink-panel strong { display:block; font-weight:650; padding:1px 0 8px; }
+.ink-swatches { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:7px; }
+.ink-swatches button { height:27px; border:1px solid var(--border-strong); border-radius:6px; cursor:pointer; }
+.ink-swatches button[aria-pressed="true"] { outline:2px solid var(--accent); outline-offset:2px; }
+.ink-swatches button:hover { outline:2px solid var(--muted); outline-offset:1px; }
+.ink-custom { display:flex; gap:6px; margin-top:10px; }
+.ink-custom input,.ink-custom button { min-height:29px; color:var(--ink); background:var(--surface-opaque); border:1px solid var(--line); border-radius:7px; font:inherit; }
+.ink-custom input { padding:4px 7px; width:100%; min-width:0; font-family:ui-monospace, monospace; }
+.ink-custom button { cursor:pointer; padding:4px 10px; color:var(--accent); background:var(--accent-soft); }
+.dropdown-glyph { font-size:17px; line-height:1; text-align:center; color:var(--accent); }
+.dropdown-stroke { background:currentColor; border-radius:8px; width:30px; }
+.stroke-options .dropdown-item { grid-template-columns:34px minmax(0,1fr); }
+.canvas-font-controls { display:flex; align-items:center; gap:4px; }
+.dropdown-trigger.tool-shapes { font-size:11px; font-weight:600; padding:3px 5px; min-height:26px; border-color:transparent; background:transparent; }
+.dropdown-trigger.tool-shapes:hover,.dropdown-trigger.tool-shapes[aria-expanded="true"] { background:var(--hover); }
